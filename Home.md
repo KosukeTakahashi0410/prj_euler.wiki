@@ -1,4 +1,4 @@
-Welcome to the prj_euler wiki!  
+プロジェクトオイラーに関してもの、またJavaに関することをWiki化すること　   
 
 ## リンク集
 [Project Euler](https://projecteuler.net/about)  
